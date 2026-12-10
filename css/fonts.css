@@ -1,0 +1,9 @@
+/* Logo / display face. The menu text itself uses the system serif (Times New
+   Roman), the typeface of the printed menu. */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/InstrumentSerif-Italic.woff2') format('woff2');
+}

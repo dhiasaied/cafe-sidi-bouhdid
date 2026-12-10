@@ -1,0 +1,94 @@
+/* ================= Menu pages: white serif on the menu's royal blue ================= */
+.page {
+  color: var(--ink); font-family: var(--serif);
+  background:
+    radial-gradient(110% 80% at 50% 38%, var(--page-light), var(--page) 58%, var(--page-dark));
+}
+/* fine inner frame */
+.page::before {
+  content: ''; position: absolute; inset: 11px; z-index: 2; pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, .16); border-radius: 2px;
+}
+.page__inner {
+  display: flex; flex-direction: column;
+  padding: 7.5% 8% 10%;
+  font-size: clamp(11px, min(calc(var(--page-w) / 28), calc(var(--page-h) / 47)), 17px);
+  line-height: 1.42;
+}
+/* centre the content vertically without ever clipping its top */
+.page__inner > :first-child { margin-top: auto; }
+.page__inner > :last-child { margin-bottom: auto; }
+.page--right .page__inner { padding-left: 9%; }
+.page--left .page__inner { padding-right: 9%; }
+
+.folio {
+  position: absolute; left: 0; right: 0; bottom: 18px; z-index: 2; text-align: center;
+  font-style: italic; font-size: 13px; color: rgba(255, 255, 255, .6); pointer-events: none;
+}
+.folio::before, .folio::after { content: ''; display: inline-block; width: 18px; height: 1px; margin: 0 8px; vertical-align: middle; background: rgba(255, 255, 255, .35); }
+
+/* ================= Categories ================= */
+.block + .block { margin-top: 1.25em; }
+.cat-title {
+  margin: 0 0 .42em; font-size: 1.55em; line-height: 1.1;
+  font-style: italic; font-weight: 700; letter-spacing: .005em;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, .25);
+}
+.cat-sub { margin: 0 0 .25em; font-size: 1em; font-weight: 700; }
+
+.block__body { display: block; }
+/* Pages with photos: name | price | photo, so every price on the page shares one column */
+.page--cols .block__body { display: grid; grid-template-columns: minmax(0, 1fr) 30%; column-gap: 4%; align-items: center; }
+.page--cols .items { grid-column: 1; align-self: start; }
+.page--cols .aside { grid-column: 2; }
+.page--cols .block:not(.block--aside) .item__desc { width: 151%; }
+
+.items { list-style: none; margin: 0; padding: 0; }
+.item {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: .9em; align-items: baseline;
+  padding: .07em 0; font-weight: 700;
+}
+.item__price { font-variant-numeric: tabular-nums; text-align: right; min-width: 3.3em; white-space: nowrap; }
+.item__desc { grid-column: 1 / -1; font-weight: 400; font-size: .84em; line-height: 1.25; color: rgba(255, 255, 255, .92); }
+.item--desc + .item { margin-top: .5em; }
+.item--desc .item__desc { margin-top: .12em; }
+
+/* ================= Photos (product shots, transparent WebP) ================= */
+.photo {
+  max-width: 100%; height: auto; object-fit: contain;
+  filter: drop-shadow(0 7px 9px rgba(0, 0, 0, .35));
+}
+.aside { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .55em; }
+.aside .photo { max-height: 6.4em; width: auto; }
+.aside--1 .photo { max-height: 6.2em; }
+.aside--4 { display: grid; grid-template-columns: 1fr 1fr; gap: .5em .3em; align-items: center; justify-items: center; }
+.aside--4 .photo { max-height: 5.6em; }
+.strip { display: flex; align-items: flex-end; justify-content: space-around; gap: 3%; margin: .7em 0 .1em; }
+.strip .photo { min-width: 0; flex: 0 1 auto; max-height: 6.6em; width: auto; }
+.strip--1 .photo { max-height: 5.8em; }
+
+/* ================= Table of contents (page 1) ================= */
+.page--toc .page__inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.sommaire { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.sommaire__emblem { width: 19%; height: auto; margin: .2em auto .55em; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .35)); }
+.sommaire__kicker { margin: 0; font-size: .82em; letter-spacing: .34em; text-transform: uppercase; color: var(--gold-light); font-weight: 700; }
+.sommaire__title { margin: .05em 0 .1em; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 3.1em; line-height: 1; color: #fff; }
+.rule { display: flex; align-items: center; gap: .5em; width: 58%; margin: .2em 0 .9em; }
+.rule::before, .rule::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.rule::after { background: linear-gradient(270deg, transparent, var(--gold)); }
+.rule i { width: 7px; height: 7px; transform: rotate(45deg); background: var(--gold); }
+.sommaire nav { width: 100%; }
+.toc { list-style: none; margin: 0; padding: 0; width: 100%; text-align: left; }
+.toc a {
+  display: flex; align-items: baseline; gap: .45em; padding: .13em .25em; border-radius: 4px;
+  text-decoration: none; font-style: italic; font-weight: 700; font-size: 1.04em;
+  transition: color .2s, background .2s;
+}
+.toc__dots { flex: 1; border-bottom: 1px dotted rgba(255, 255, 255, .45); transform: translateY(-.25em); min-width: 1em; }
+.toc__page { font-style: normal; font-variant-numeric: tabular-nums; color: var(--gold-light); }
+.toc a:hover, .toc a:focus-visible { color: var(--gold-light); background: rgba(255, 255, 255, .06); }
+
+/* ================= Closing emblem (last page) ================= */
+.page-emblem { display: flex; flex-direction: column; align-items: center; margin-top: 2.2em; opacity: .95; }
+.page-emblem svg { width: 30%; height: auto; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .35)); }
+.page-emblem__name { margin-top: .35em; font-family: var(--display); font-style: italic; font-size: 1.7em; color: var(--gold-light); }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 560"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#f8e9bb"/><stop offset=".38" stop-color="#d9b265"/>
+  <stop offset=".55" stop-color="#f4dfa1"/><stop offset=".8" stop-color="#c29445"/><stop offset="1" stop-color="#e9cd88"/>
+</linearGradient><symbol id="emblem" viewBox="0 0 200 250">
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24.1 236V118A78 78 0 1 1 175.9 118V236" stroke-width="3.2"/>
+    <path d="M34.4 236V118A68 68 0 1 1 165.6 118V236" stroke-width="1.4"/>
+    <path d="M12 236H188" stroke-width="3.2"/>
+    <path d="M26 245H174" stroke-width="1.4"/>
+    <path d="M87 150c-9-9 7-17-1-27s7-18 0-27" stroke-width="3"/>
+    <path d="M100 152c-9-10 8-19-1-30s8-20 0-31" stroke-width="3"/>
+    <path d="M113 150c-9-9 7-17-1-27s7-18 0-27" stroke-width="3"/>
+    <path d="M136 172c18-2 20 22-2 24" stroke-width="4"/>
+  </g>
+  <g fill="url(#gold)">
+    <circle cx="48.3" cy="75.9" r="2"/><circle cx="57.0" cy="62.6" r="2"/><circle cx="69.0" cy="52.2" r="2"/><circle cx="83.3" cy="45.5" r="2"/><circle cx="99.0" cy="43.0" r="2"/><circle cx="114.8" cy="44.9" r="2"/><circle cx="129.4" cy="51.1" r="2"/><circle cx="141.7" cy="61.1" r="2"/><circle cx="150.8" cy="74.1" r="2"/>
+    <polygon points="100.00,60.00 102.37,64.27 107.07,62.93 105.73,67.63 110.00,70.00 105.73,72.37 107.07,77.07 102.37,75.73 100.00,80.00 97.63,75.73 92.93,77.07 94.27,72.37 90.00,70.00 94.27,67.63 92.93,62.93 97.63,64.27"/>
+    <path d="M62 160H138V172C138 199 121 211 100 211C79 211 62 199 62 172Z"/>
+    <ellipse cx="100" cy="217" rx="50" ry="7"/>
+  </g>
+  <path d="M68 166H132" stroke="#0a2a63" stroke-opacity=".35" stroke-width="2" fill="none"/>
+</symbol></defs><rect width="400" height="560" fill="#0b2f6e"/>
+  <use href="#emblem" x="110" y="28" width="180" height="225"/>
+  <text x="200" y="358" text-anchor="middle" font-family="'Instrument Serif', 'Times New Roman', serif" font-style="italic" font-size="104" fill="url(#gold)">Café</text>
+  <text x="200" y="418" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-weight="700" font-size="35" textLength="318" lengthAdjust="spacing" fill="url(#gold)">SIDI BOUHDID</text>
+  <g stroke="url(#gold)" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M70 452H176M224 452H330"/>
+    <path d="M200 442L210 452L200 462L190 452Z" fill="url(#gold)"/>
+    <circle cx="183" cy="452" r="2" fill="url(#gold)" stroke="none"/><circle cx="217" cy="452" r="2" fill="url(#gold)" stroke="none"/>
+  </g>
+  <text x="200" y="496" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-size="15.5" textLength="292" lengthAdjust="spacing" fill="url(#gold)">CAFÉS · GLACES · CRÊPES · PIZZAS</text>
+</svg>
