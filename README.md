@@ -6,29 +6,6 @@
 
 ---
 
-## Table of Contents
-
-1. [Overview](#overview)
-2. [Project Objectives](#project-objectives)
-3. [Features](#features)
-4. [Technologies Used](#technologies-used)
-5. [UI/UX Design](#uiux-design)
-6. [Project Architecture](#project-architecture)
-7. [Installation](#installation)
-8. [Getting Started](#getting-started)
-9. [Project Structure](#project-structure)
-10. [Configuration](#configuration)
-11. [Screenshots & Preview](#screenshots--preview)
-12. [Video Presentation](#video-presentation)
-13. [Performance & Optimization](#performance--optimization)
-14. [Responsive Design](#responsive-design)
-15. [Security](#security)
-16. [Future Improvements](#future-improvements)
-17. [Author](#author)
-18. [License](#license)
-
----
-
 ## Overview
 
 The site opens on a **closed menu book**: a navy leather cover with the Café Sidi Bouhdid logo in gold foil. Clicking the cover, or the *Ouvrir la carte* button, swings the cover open on its spine and reveals the menu.
@@ -102,6 +79,13 @@ The whole site is in **French only**, with no Arabic text. It is fully **static*
 | Typography | **Times New Roman** (system) · **Instrument Serif Italic** | The printed menu's typeface for the menu text; Instrument Serif (self-hosted) for the logo |
 
 No frameworks, CSS libraries, Node.js, npm or build tools are used.
+
+### Credits and Third-Party Notices
+
+- **Lucide** icons: ISC license.
+- **Instrument Serif** font: SIL Open Font License 1.1.
+- The menu content and prices belong to Café Sidi Bouhdid.
+- The product photos were generated with Magnific for this site.
 
 ---
 
@@ -254,7 +238,7 @@ The full logo is in [`assets/logo/logo-cafe-sidi-bouhdid.svg`](assets/logo/logo-
 
 ## Video Presentation
 
-No video presentation is included in this repository yet. When one is recorded, add its link or file here.
+No video presentation is currently available for this project.
 
 ---
 
@@ -301,23 +285,14 @@ No video presentation is included in this repository yet. When one is recorded, 
 - Add the café's address, opening hours and contact details once they are provided.
 - Offer a print-friendly version of the menu.
 
----
-
 ## Author
 
-**Dhia Eddine Saied** — Full-Stack Developer and UI/UX Designer
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
 
-- ✉️ [dhiasaied733@gmail.com](mailto:dhiasaied733@gmail.com)
-
----
+- GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-No license file is included in this project. Unless the author states otherwise, all rights to the site's code and design are reserved. The menu content and prices belong to Café Sidi Bouhdid. The product photos were generated with Magnific for this site.
-
-Third-party components keep their own licenses:
-
-| Component | License |
-|---|---|
-| Lucide | ISC |
-| Instrument Serif | SIL Open Font License 1.1 |
+© Dhia Eddine Saied — All Rights Reserved.
